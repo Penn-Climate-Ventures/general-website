@@ -106,9 +106,9 @@ export class ProgramDetails extends Component {
               <Subtitle>Policy</Subtitle>
 
                 <Text>
-                This year, the Policy committee will work with two statewide environmental nonprofits to provide analysis legislative frameworks, and educational materials 
+                This year, the Policy committee will work with two statewide environmental nonprofits to provide analysis, legislative frameworks,, and educational materials 
                 for innovative climate policy ideas in Pennsylvania. No prior experience required - we’re looking for students passionate about climate and who 
-                like tot write, research, present, and discuss policy!
+                like to write, research, present, and discuss policy!
                 </Text>
               </div>
 
@@ -117,7 +117,7 @@ export class ProgramDetails extends Component {
 
                 <Text>
                 The Prize committee organizes a climate pitch competition for college startups in the space each April, with participants from 
-                across the globe competing for investment. The Prize team is at the core of what PCV does and will be unique in that it will function with it’s own sub
+                across the globe competing for investment. The Prize team is at the core of what PCV does and will be unique in that it will function with its own sub
                  teams, enabling members to cross-apply their skills in marketing, logistics, fundraising, and planning. We are looking for students excited about the 
                  climate startup space and cutting-edge innovation, and are collaborative, detail-oriented and organized. 
                 </Text>

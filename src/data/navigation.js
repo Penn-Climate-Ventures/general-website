@@ -8,6 +8,10 @@ import LinkedIn from "../images/icons/linkedin.png"
 
 export const navLinks = [
   {
+    linkName: "About",
+    url: "/about"
+  },
+  {
     linkName: "Get Involved",
     url: "/get-involved"
   },
@@ -19,10 +23,11 @@ export const navLinks = [
     linkName: "Committees",
     url: "/consulting"
   },
-  {
-    linkName: "Internships",
-    url: "/internships"
-  },
+  // Hidden until the internships list is updated
+  // {
+  //   linkName: "Internships",
+  //   url: "/internships"
+  // },
   {
     linkName: "Prize",
     url: "/prize"
@@ -35,10 +40,6 @@ export const navLinks = [
     linkName: "Blog",
     url: "/blog"
   },
-  // {
-  //   linkName: "About",
-  //   url: "/about"
-  // }
 ]
 
 const SocialMedia = s.img`

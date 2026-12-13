@@ -48,12 +48,6 @@ const GetInvolvedPage = () => {
             Use this to join our listserv!
           </UrlLink>
         </Text>
-
-        <Subtitle>Internships</Subtitle>
-        <Text>
-          Click <a href="/internships">here</a> to see a list of available
-          internships!
-        </Text>
       </Container>
     </PageLayout>
   )
